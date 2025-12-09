@@ -1,0 +1,24 @@
+<h1>Daftar Produk</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>SKU</th>
+      <th>Nama</th>
+      <th>Harga</th>
+      <th>Stok</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% products.forEach(p => { %>
+      <tr>
+        <td><%= p.id %></td>
+        <td><%= p.sku %></td>
+        <td><%= p.name %></td>
+        <td>Rp <%= Number(p.price).toLocaleString('id-ID') %></td>
+        <td><%= p.quantity ?? 0 %></td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>

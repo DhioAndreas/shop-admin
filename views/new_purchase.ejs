@@ -1,0 +1,23 @@
+<h1>Input Pembelian (Admin)</h1>
+
+<form action="/admin/purchases" method="post">
+  <div>
+    <label>Produk:</label>
+    <select name="product_id">
+      <% products.forEach(p => { %>
+        <option value="<%= p.id %>">
+          <%= p.name %> — Stok: <%= p.quantity ?? 0 %> — Rp <%= Number(p.price).toLocaleString('id-ID') %>
+        </option>
+      <% }) %>
+    </select>
+  </div>
+
+  <div>
+    <label>Qty:</label>
+    <input type="number" name="qty" value="1" min="1" required />
+  </div>
+
+  <div>
+    <button type="submit">Simpan Pembelian</button>
+  </div>
+</form>

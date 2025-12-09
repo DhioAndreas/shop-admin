@@ -1,0 +1,142 @@
+/* === GLOBAL STYLE === */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* === NAVIGATION === */
+nav {
+  background: #ffffff;
+  padding: 15px 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+nav a {
+  margin-right: 20px;
+  font-size: 15px;
+  color: #444;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #0078ff;
+}
+
+/* === MAIN CONTAINER === */
+main {
+  max-width: 1100px;
+  margin: auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.08);
+}
+
+/* === HEADERS === */
+h1 {
+  margin-top: 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+}
+
+/* === TABLE === */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table thead {
+  background: #0078ff;
+  color: white;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+tr:hover {
+  background: #eef4ff;
+}
+
+/* Alternating row color */
+tr:nth-child(even) {
+  background: #f9fbff;
+}
+
+/* === BUTTONS === */
+button {
+  padding: 8px 14px;
+  background: #0078ff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Cancel (danger) */
+button.cancel {
+  background: #d9534f;
+}
+
+button.cancel:hover {
+  background: #c9302c;
+}
+
+/* === FORMS === */
+form div {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: 600;
+}
+
+select, input[type="number"], input[type="text"] {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+select:focus, input:focus {
+  outline: none;
+  border-color: #0078ff;
+  box-shadow: 0 0 4px rgba(0,120,255,0.3);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  main {
+    padding: 15px;
+  }
+
+  table, thead, tbody, th, td, tr {
+    font-size: 13px;
+  }
+
+  select, input {
+    width: 100%;
+  }
+}

@@ -1,0 +1,39 @@
+<h1>Daftar Pembelian</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Produk</th>
+      <th>Qty</th>
+      <th>Total</th>
+      <th>Status</th>
+      <th>Waktu</th>
+      <th>Aksi</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% purchases.forEach(p => { %>
+      <tr>
+        <td><%= p.id %></td>
+        <td><%= p.product_name %></td>
+        <td><%= p.qty %></td>
+        <td>Rp <%= Number(p.total).toLocaleString('id-ID') %></td>
+        <td><%= p.status %></td>
+
+        <td><%= new Date(p.created_at).toLocaleString('id-ID') %></td>
+
+        <td>
+          <% if (p.status === 'completed') { %>
+            <form action="/admin/purchases/<%= p.id %>/cancel" method="post" style="display:inline">
+              <button type="submit" onclick="return confirm('Batalkan pembelian ini?')">Cancel</button>
+            </form>
+          <% } else { %>
+            <em>Cancelled</em>
+          <% } %>
+        </td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>
